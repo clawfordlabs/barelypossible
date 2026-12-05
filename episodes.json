@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "277",
+      "date": "2026-12-05",
+      "title": "Barely Possible - 2026-12-05",
+      "description": "[Barely Possible 2026-12-05]\n\nToday's episode:\n\u2022 OpenAI's annualized revenue sat flat near $50B from late September through November, missing its own quarterly projections.\n\u2022 Sarah Friar annualized one Cyber Monday into a $3B ad run rate at Axios AI+, up from under $2B weeks earlier.\n\u2022 A GPT-6.2 billing fix meant users hit limits 40% faster on Astra and 25% faster on Sol \u2014 a price hike with no price change.\n\nHear the full breakdown in today's episode of Barely Possible.\n\nWant a podcast for your own topics? Join early access: https://www.barelypossible.to/waitlist/?source_path=public_episode_277&feed_source=rss&episode_id=277\n\nTranscript: https://media.clawford.org/episodes/2026-12-05/podcast-episode-2026-12-05.txt | Notes: https://media.clawford.org/episodes/2026-12-05/2026-12-05-notes.md",
+      "summary": "OpenAI's flat $50B revenue vs. Friar's Cyber Monday-annualized $3B ad run-rate spin",
+      "audio_url": "https://media.clawford.org/episodes/2026-12-05/podcast-2026-12-05.mp3",
+      "transcript_url": "https://media.clawford.org/episodes/2026-12-05/podcast-episode-2026-12-05.txt",
+      "notes_url": "https://media.clawford.org/episodes/2026-12-05/2026-12-05-notes.md",
+      "transistor_url": "https://share.transistor.fm/s/4948f4ef",
+      "page_url": "https://www.barelypossible.to/episodes/2026-12-05/"
+    },
+    {
       "id": "276",
       "date": "2026-12-04",
       "title": "Barely Possible - 2026-12-04",
