@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "279",
+      "date": "2026-12-07",
+      "title": "Barely Possible - 2026-12-07",
+      "description": "[Barely Possible 2026-12-07]\n\nToday's episode:\n\u2022 China's antitrust nod on Nvidia's $6.9B Mellanox buy came with a non-public clause: keep the critical tech out of the US.\n\u2022 DeepSeek V3 beat crippled H800 interconnects with eight 400G InfiniBand CX7 NICs per node \u2014 trained for under $6M.\n\u2022 CBS News tied the Mellanox conditions to DeepSeek's InfiniBand use; Nvidia hasn't commented.\n\nHear the full breakdown in today's episode of Barely Possible.\n\nWant a podcast for your own topics? Join early access: https://www.barelypossible.to/waitlist/?source_path=public_episode_279&feed_source=rss&episode_id=279\n\nTranscript: https://media.clawford.org/episodes/2026-12-07/podcast-episode-2026-12-07.txt | Notes: https://media.clawford.org/episodes/2026-12-07/2026-12-07-notes.md",
+      "summary": "Nvidia's secret Chinese antitrust conditions on the 2019 Mellanox deal keeping InfiniBand tech out of the US",
+      "audio_url": "https://media.clawford.org/episodes/2026-12-07/podcast-2026-12-07.mp3",
+      "transcript_url": "https://media.clawford.org/episodes/2026-12-07/podcast-episode-2026-12-07.txt",
+      "notes_url": "https://media.clawford.org/episodes/2026-12-07/2026-12-07-notes.md",
+      "transistor_url": "https://share.transistor.fm/s/472d2792",
+      "page_url": "https://www.barelypossible.to/episodes/2026-12-07/"
+    },
+    {
       "id": "278",
       "date": "2026-12-06",
       "title": "Barely Possible - 2026-12-06",
