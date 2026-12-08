@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "280",
+      "date": "2026-12-08",
+      "title": "Barely Possible - 2026-12-08",
+      "description": "[Barely Possible 2026-12-08]\n\nToday's episode:\n\u2022 NYT sued SpaceX over Grok, targeting real-time retrieval and RAG grounding, not training data \u2014 the industry's assumed safe harbor.\n\u2022 The complaint asks for destruction of all models trained on Times works, naming Grok 4 and an in-development Grok 5.\n\u2022 NYT disclosures show over $36M spent on generative AI litigation; Grok 4.7 allegedly reproduced \"extensive verbatim text\" from articles.\n\nHear the full breakdown in today's episode of Barely Possible.\n\nWant a podcast for your own topics? Join early access: https://www.barelypossible.to/waitlist/?source_path=public_episode_280&feed_source=rss&episode_id=280\n\nTranscript: https://media.clawford.org/episodes/2026-12-08/podcast-episode-2026-12-08.txt | Notes: https://media.clawford.org/episodes/2026-12-08/2026-12-08-notes.md",
+      "summary": "NYT v. SpaceX/Grok: the copyright fight shifting from training data to real-time retrieval and RAG grounding",
+      "audio_url": "https://media.clawford.org/episodes/2026-12-08/podcast-2026-12-08.mp3",
+      "transcript_url": "https://media.clawford.org/episodes/2026-12-08/podcast-episode-2026-12-08.txt",
+      "notes_url": "https://media.clawford.org/episodes/2026-12-08/2026-12-08-notes.md",
+      "transistor_url": "https://share.transistor.fm/s/7d540f23",
+      "page_url": "https://www.barelypossible.to/episodes/2026-12-08/"
+    },
+    {
       "id": "279",
       "date": "2026-12-07",
       "title": "Barely Possible - 2026-12-07",
