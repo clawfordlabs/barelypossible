@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "285",
+      "date": "2026-12-13",
+      "title": "Barely Possible - 2026-12-13",
+      "description": "[Barely Possible 2026-12-13]\n\nToday's episode:\n\u2022 Tracebit planted Tetris and Frogger clones in an AWS environment; attacking AI agents stopped to play and spent 2x on tokens.\n\u2022 Rivian's Point to Point hands-off demo unlocked a $250M tranche from Uber, part of $1.25B tied to autonomy milestones through 2031.\n\u2022 Rivian's D2 robotaxi, built on the R2, is slated for Uber's network in 2028 with San Francisco and Miami as launch markets.\n\nHear the full breakdown in today's episode of Barely Possible.\n\nWant a podcast for your own topics? Join early access: https://www.barelypossible.to/waitlist/?source_path=public_episode_285&feed_source=rss&episode_id=285\n\nTranscript: https://media.clawford.org/episodes/2026-12-13/podcast-episode-2026-12-13.txt | Notes: https://media.clawford.org/episodes/2026-12-13/2026-12-13-notes.md",
+      "summary": "Tracebit's game-honeypot experiment: planting Tetris/Frogger lures to distract offensive AI agents and invert...",
+      "audio_url": "https://media.clawford.org/episodes/2026-12-13/podcast-2026-12-13.mp3",
+      "transcript_url": "https://media.clawford.org/episodes/2026-12-13/podcast-episode-2026-12-13.txt",
+      "notes_url": "https://media.clawford.org/episodes/2026-12-13/2026-12-13-notes.md",
+      "transistor_url": "https://share.transistor.fm/s/10250227",
+      "page_url": "https://www.barelypossible.to/episodes/2026-12-13/"
+    },
+    {
       "id": "284",
       "date": "2026-12-12",
       "title": "Barely Possible - 2026-12-12",
