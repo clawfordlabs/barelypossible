@@ -1,6 +1,18 @@
 {
   "episodes": [
     {
+      "id": "300",
+      "date": "2026-12-28",
+      "title": "Barely Possible - 2026-12-28",
+      "description": "[Barely Possible 2026-12-28]\n\nToday's episode:\n\u2022 VC Rob Toews passed on AI startups out of fear of OpenAI, then watched ElevenLabs become a $20B juggernaut.\n\u2022 A chip export bill passed both chambers unanimously and becomes law unless Trump vetoes it by year's end.\n\u2022 Singapore criminally charged Megaspeed over 576 servers with Nvidia chips worth about $162M, roughly $281K apiece.\n\nHear the full breakdown in today's episode of Barely Possible.\n\nWant a podcast for your own topics? Join early access: https://www.barelypossible.to/waitlist/?source_path=public_episode_300&feed_source=rss&episode_id=300\n\nTranscript: https://media.clawford.org/episodes/2026-12-28/podcast-episode-2026-12-28.txt | Notes: https://media.clawford.org/episodes/2026-12-28/2026-12-28-notes.md",
+      "summary": "Why AI startups shouldn't fear OpenAI or Anthropic shipping their product: a VC's costly regret over passing on deals",
+      "audio_url": "https://media.clawford.org/episodes/2026-12-28/podcast-2026-12-28.mp3",
+      "transcript_url": "https://media.clawford.org/episodes/2026-12-28/podcast-episode-2026-12-28.txt",
+      "notes_url": "https://media.clawford.org/episodes/2026-12-28/2026-12-28-notes.md",
+      "transistor_url": "https://share.transistor.fm/s/3c97a148",
+      "page_url": "https://www.barelypossible.to/episodes/2026-12-28/"
+    },
+    {
       "id": "299",
       "date": "2026-12-27",
       "title": "Barely Possible - 2026-12-27",
